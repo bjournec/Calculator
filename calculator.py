@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
 import argparse
 
+
+
 def add(a: float, b: float) -> float:
-    raise NotImplementedError("add not implemented yet")
+   return a+b
 
 def sub(a: float, b: float) -> float:
-    raise NotImplementedError("sub not implemented yet")
+   return a-b
 
 def mul(a: float, b: float) -> float:
-    raise NotImplementedError("mul not implemented yet")
+   return a*b
 
 def div(a: float, b: float) -> float:
-    raise NotImplementedError("div not implemented yet")
-
+    if b == 0:
+        raise ZeroDivisionError("Division by zero")
+    return a/b
 OPS = {"add": add, "sub": sub, "mul": mul, "div": div}
 
 def main():
